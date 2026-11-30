@@ -1,88 +1,101 @@
 {
   "alertas": [
     {
-      "categoria": "trafico",
-      "descripcion": "Un ciclista identificado como Gabriel 'N' fallecio la tarde del viernes 27 de noviembre al ser atropellado por el operador de una grua en el Libramiento Jose Maria Morelos, justo debajo del puente del bulevar Miguel Hidalgo, entre las colonias El Peluchan y Ciudad Aurora. El accidente se registro alrededor de las 13:00 horas, mientras caia una lluvia ligera en la zona. La victima circulaba en una bicicleta tipo montana color azul con direccion al Camino a Ibarrilla. El percance provoco el cierre parcial de la vialidad y congestionamiento vehicular que se extendio hasta las inmediaciones del Parque Metropolitano. Peritos de la Fiscalia General del Estado procesaron la escena y aseguraron videos de camaras cercanas para identificar al responsable.",
-      "emoji": "🚴",
-      "fecha_publicacion": "2026-11-27T13:00:00-06:00",
-      "fecha_vigencia": "2026-11-28T23:59:00-06:00",
-      "fuente": "El Heraldo de Leon",
+      "categoria": "clima",
+      "descripcion": "La manana de este lunes 30 de noviembre, a las 07:36 horas, se registro un sismo de magnitud preliminar 6.8 con epicentro a 30 kilometros al suroeste de Tonala, Chiapas, y una profundidad estimada de 80 kilometros, segun el Servicio Sismologico Nacional. Telefonos celulares en varios municipios de Guanajuato, entre ellos Leon, recibieron la alerta sismica a traves del sistema de notificaciones de emergencia. En Guanajuato no se percibio el movimiento de forma generalizada y hasta el momento no se reportan danos. Proteccion Civil mantiene la revision de inmuebles y se recomienda conservar la calma, identificar rutas de evacuacion y mantenerse atento a los canales oficiales.",
+      "emoji": "🌎",
+      "fecha_publicacion": "2026-11-30T07:36:00-06:00",
+      "fecha_vigencia": "2026-11-30T23:59:00-06:00",
+      "fuente": "Azteca Bajio / Servicio Sismologico Nacional",
       "id": "ALERTA_001",
+      "prioridad": "media",
+      "titulo": "Sismo de 6.8 en Chiapas activa la alerta sismica en celulares de Guanajuato",
+      "ubicacion": "Leon, Guanajuato y varios municipios del estado",
+      "url": "https://www.aztecabajio.com/noticias/alerta-sismica-se-activa-en-celulares-de-municipios-de-guanajuato-por-sismo-de-68-hoy-30-de-noviembre-2026/"
+    },
+    {
+      "categoria": "trafico",
+      "descripcion": "La noche del domingo 29 de noviembre, alrededor de las 23:00 horas, una camioneta blanca termino volcada sobre el bulevar Vicente Valtierra, en el cruce con la calle Herreros, colonia El Coecillo, en Leon. Segun los primeros reportes, los ocupantes de la camioneta presuntamente intentaron escapar tras un atropellamiento en la colonia San Felipe de Jesus; durante la huida chocaron contra varias unidades y la camioneta termino con las llantas hacia arriba. Al menos cuatro personas resultaron lesionadas, una de ellas en estado critico, y hubo danos materiales en distintos puntos del bulevar. Autoridades de transito y paramedicos atendieron la zona; se recomienda extremar precauciones al circular por Vicente Valtierra.",
+      "emoji": "🚗",
+      "fecha_publicacion": "2026-11-30T08:54:00-06:00",
+      "fecha_vigencia": "2026-11-30T23:59:00-06:00",
+      "fuente": "Azteca Bajio",
+      "id": "ALERTA_002",
       "prioridad": "alta",
-      "titulo": "Ciclista muere atropellado por una grua en el Libramiento Jose Maria Morelos",
-      "ubicacion": "Libramiento Jose Maria Morelos, debajo del puente del Blvd. Miguel Hidalgo",
-      "url": "https://www.heraldoleon.mx/joven-ciclista-muere-arrollado-por-una-grua/"
+      "titulo": "Volcadura en Blvd. Vicente Valtierra deja cuatro lesionados, uno en estado critico",
+      "ubicacion": "Blvd. Vicente Valtierra y calle Herreros, colonia El Coecillo",
+      "url": "https://www.aztecabajio.com/noticias/volcadura-en-bulevar-vicente-valtierra-en-leon-deja-cuatro-lesionados-uno-esta-en-estado-critico/"
+    },
+    {
+      "categoria": "trafico",
+      "descripcion": "La manana de este lunes 30 de noviembre se registro un accidente vial sobre la carretera federal 45, en el tramo Irapuato-Silao, pasando el Parque Industrial FIPASI, con direccion hacia Leon. El percance genera trafico pesado para los automovilistas que circulan por la zona. Hasta el momento no se cuenta con informacion confirmada sobre personas lesionadas ni sobre las causas del accidente. Se recomienda a los conductores reducir la velocidad, mantener distancia entre vehiculos y considerar vias alternas como el Eje Metropolitano.",
+      "emoji": "🚗",
+      "fecha_publicacion": "2026-11-30T08:00:00-06:00",
+      "fecha_vigencia": "2026-11-30T23:59:00-06:00",
+      "fuente": "Azteca Bajio",
+      "id": "ALERTA_003",
+      "prioridad": "media",
+      "titulo": "Accidente en carretera Irapuato-Silao provoca trafico pesado rumbo a Leon este lunes",
+      "ubicacion": "Carretera federal 45 Irapuato-Silao, pasando Parque Industrial FIPASI, direccion a Leon",
+      "url": "https://www.aztecabajio.com/noticias/accidente-en-carretera-irapuato-silao-provoca-trafico-pesado-rumbo-a-leon-este-lunes-30-noviembre-2026/"
     },
     {
       "categoria": "seguridad",
-      "descripcion": "Un joven de 25 anos, identificado como Alonso, murio tras recibir una descarga electrica en la parte alta de una teneria de la colonia Industrial Santa Crocce, en Leon. El accidente ocurrio a las 9:29 de la manana del viernes 27 de noviembre, en una fabrica ubicada en la calle Santa Crocce, rumbo a la salida a San Francisco del Rincon, cerca del bulevar Juan Jose Torres Landa. De acuerdo con el reporte al Sistema de Emergencias 911, el joven realizaba maniobras de mantenimiento en la azotea cuando se acerco demasiado a un transformador en medio de la lluvia y recibio la descarga. Bomberos y Proteccion Civil acudieron al lugar, pero solo pudieron confirmar que ya no contaba con signos vitales. Debido a que los transformadores continuaban energizados, el cuerpo no pudo ser recuperado de inmediato y personal de la CFE realizo maniobras para desconectar las cuchillas.",
-      "emoji": "⚡",
-      "fecha_publicacion": "2026-11-27T09:29:00-06:00",
-      "fecha_vigencia": "2026-11-28T23:59:00-06:00",
+      "descripcion": "Minutos antes de las 18:00 horas del domingo 29 de noviembre, un hombre de 34 anos resulto herido de bala tras una discusion vial sobre el libramiento Jose Maria Morelos, cerca del cruce con el bulevar Miguel Hidalgo, a la altura de la colonia Arboledas de Ibarrilla. Jose Carlos conducia una camioneta Nissan Frontier acompanado de su esposa, su hija y su suegra, cuando discutio con el conductor de una camioneta Volkswagen Saveiro blanca; al bajar de su vehiculo, el otro conductor le disparo en al menos tres ocasiones y escapo. Herido, con dos impactos en abdomen y brazo derecho, condujo hasta su domicilio, donde pidio apoyo al 911. La Policia Municipal desplego un operativo y localizo abandonada la camioneta Saveiro en la colonia Punta Nogal; la Fiscalia investiga el caso.",
+      "emoji": "🚨",
+      "fecha_publicacion": "2026-11-29T18:00:00-06:00",
+      "fecha_vigencia": "2026-11-30T23:59:00-06:00",
       "fuente": "Periodico AM",
-      "id": "ALERTA_002",
-      "prioridad": "alta",
-      "titulo": "Joven muere electrocutado en una teneria de la colonia Industrial Santa Crocce",
-      "ubicacion": "Calle Santa Crocce, colonia Industrial Santa Crocce",
-      "url": "https://www.am.com.mx/leon/2026/11/27/fallece-joven-en-teneria-al-recibir-descarga-electrica-en-leon-1871294.html"
-    },
-    {
-      "categoria": "trafico",
-      "descripcion": "A partir del martes 1 de diciembre, el paradero Cerrito de Jerez del Sistema Integrado de Transporte de Leon permanecera cerrado temporalmente debido a los trabajos de renovacion de la infraestructura de drenaje que realizara SAPAL sobre el bulevar Adolfo Lopez Mateos. La Direccion General de Movilidad informo que el cierre tendra una duracion aproximada de cinco meses. Durante ese periodo, las personas usuarias podran ascender y descender en el paradero Julian de Obregon, ubicado en las inmediaciones. Para los automovilistas se recomiendan como vias alternas los bulevares Juan Jose Torres Landa, La Luz, Juan Alonso de Torres, Francisco Gonzalez Bocanegra, Vicente Valtierra, Timoteo Lozano y Delta, asi como la avenida Los Industriales. Se recomienda anticipar los tiempos de traslado.",
-      "emoji": "🚍",
-      "fecha_publicacion": "2026-11-27T15:53:00-06:00",
-      "fecha_vigencia": "2027-05-01T23:59:00-06:00",
-      "fuente": "Direccion General de Movilidad / leon.mx",
-      "id": "ALERTA_003",
-      "prioridad": "media",
-      "titulo": "Cerraran el paradero Cerrito de Jerez por cinco meses a partir del 1 de diciembre por obras de SAPAL",
-      "ubicacion": "Paradero Cerrito de Jerez, Blvd. Adolfo Lopez Mateos",
-      "url": "https://leon.mx/cierran-el-paradero-cerrito-de-jerez-desde-el-1-de-diciembre-por-obras-de-sapal/"
-    },
-    {
-      "categoria": "trafico",
-      "descripcion": "Un choque multiple se registro la tarde del viernes 27 de noviembre sobre la carretera Leon-Cueramaro, a la altura de la comunidad de La Esmeralda, luego de que un vehiculo presuntamente perdiera una de sus llantas mientras circulaba por la vialidad. El incidente provoco que otras unidades se vieran involucradas en el percance, por lo que las autoridades pidieron a los conductores extremar precauciones al transitar por este tramo. Hasta el momento no se cuenta con informacion oficial sobre personas lesionadas ni sobre la cantidad exacta de vehiculos involucrados.",
-      "emoji": "🚗",
-      "fecha_publicacion": "2026-11-27T17:56:00-06:00",
-      "fecha_vigencia": "2026-11-28T23:59:00-06:00",
-      "fuente": "Azteca Bajio",
       "id": "ALERTA_004",
-      "prioridad": "media",
-      "titulo": "Choque multiple en la carretera Leon-Cueramaro a la altura de La Esmeralda",
-      "ubicacion": "Carretera Leon-Cueramaro, a la altura de La Esmeralda",
-      "url": "https://www.aztecabajio.com/noticias/alerta-vial-ch0qu3-multiple-en-la-carretera-leoncueramaro/"
+      "prioridad": "alta",
+      "titulo": "Conductor baleado tras discusion vial en el Libramiento Jose Maria Morelos",
+      "ubicacion": "Libramiento Jose Maria Morelos y Blvd. Miguel Hidalgo, colonia Arboledas de Ibarrilla",
+      "url": "https://www.am.com.mx/leon/2026/11/29/discusion-vial-termina-con-jose-carlos-baleado-en-leon-condujo-herido-hasta-su-casa-1871973.html"
     },
     {
-      "categoria": "trafico",
-      "descripcion": "La manana del viernes 27 de noviembre, en el segundo dia de lluvias por la primera tormenta invernal, un trailer de doble remolque quedo atorado en el desnivel del cruce de los bulevares Hermanos Aldama y Timoteo Lozano y detuvo la circulacion por casi una hora. La lluvia y el pavimento mojado provocaron ademas choques y unidades varadas en distintos puntos de la ciudad, asi como semaforos apagados que se restablecieron cerca de las 10:00 horas. Agentes de Policia Vial y cuerpos de emergencia abanderaron las zonas afectadas, retiraron los vehiculos con gruas y agilizaron el trafico vehicular. Se recomienda manejar con precaucion por piso mojado y anticipar retrasos en los traslados.",
-      "emoji": "🚛",
-      "fecha_publicacion": "2026-11-27T08:30:00-06:00",
-      "fecha_vigencia": "2026-11-28T23:59:00-06:00",
-      "fuente": "El Heraldo de Leon",
+      "categoria": "seguridad",
+      "descripcion": "La tarde del domingo 29 de noviembre se registro un incendio al interior de una vivienda ubicada en la calle Torneros de Echeveste, en la colonia Hacienda Echeveste, en Leon. Vecinos alertaron por una densa columna de humo visible en el cielo y elementos del Cuerpo de Bomberos y de Proteccion Civil acudieron al domicilio para sofocar el fuego. El incendio consumio una cama, ropa, un sillon y diverso mueblaje, ademas de danar la estructura del inmueble y un ventanal. No se reportaron personas lesionadas y las causas del fuego aun se desconocen.",
+      "emoji": "🔥",
+      "fecha_publicacion": "2026-11-29T18:30:00-06:00",
+      "fecha_vigencia": "2026-11-30T23:59:00-06:00",
+      "fuente": "Azteca Bajio",
       "id": "ALERTA_005",
       "prioridad": "media",
-      "titulo": "Trailer de doble remolque queda atorado en el desnivel de Hermanos Aldama y Timoteo Lozano",
-      "ubicacion": "Desnivel de Blvd. Hermanos Aldama y Blvd. Timoteo Lozano",
-      "url": "https://www.heraldoleon.mx/continuan-choques-en-segundo-dia-de-lluvias/"
+      "titulo": "Incendio en vivienda de la colonia Hacienda Echeveste moviliza a Bomberos",
+      "ubicacion": "Calle Torneros de Echeveste, colonia Hacienda Echeveste",
+      "url": "https://www.aztecabajio.com/noticias/incendio-en-vivienda-de-hacienda-de-echeveste-moviliza-a-bomberos-en-leon-hoy-29-de-noviembre/"
     },
     {
-      "categoria": "clima",
-      "descripcion": "La primera tormenta invernal de la temporada se mantendra sobre el occidente de Mexico este fin de semana. El Servicio Meteorologico Nacional pronostica para el sabado 28 y domingo 29 de noviembre temperaturas minimas de 0 a 5 grados con posibles heladas en zonas serranas de Guanajuato, asi como posible caida de nieve o aguanieve en cimas montanosas superiores a los 2,800 metros sobre el nivel del mar. En la ciudad de Leon se esperan intervalos de chubascos de 5 a 25 mm y ambiente frio a muy frio durante la madrugada. Se recomienda abrigarse, proteger a ninos y adultos mayores, y extremar precauciones al conducir por pavimento mojado.",
-      "emoji": "❄️",
-      "fecha_publicacion": "2026-11-28T06:00:00-06:00",
-      "fecha_vigencia": "2026-11-29T23:59:00-06:00",
-      "fuente": "Servicio Meteorologico Nacional / Milenio",
+      "categoria": "trafico",
+      "descripcion": "Cerca de las 22:00 horas del domingo 29 de noviembre, un motociclista de 57 anos resulto gravemente herido al impactarse contra un taxi en el cruce del bulevar Juan Jose Torres Landa con Paseo de Jerez, a la altura de la colonia Jardines de Jerez. Segun los reportes, el motociclista presuntamente se paso el semaforo en rojo, circulaba a exceso de velocidad y presentaba aliento alcoholico; el taxista y sus dos pasajeros resultaron ilesos. Mientras los socorristas atendian al herido, un grupo de jovenes agredio al taxi y se armo una pelea campal en pleno bulevar, que fue controlada por agentes de policia. El motociclista fue trasladado a un hospital y el taxista quedo detenido para las investigaciones.",
+      "emoji": "🏍️",
+      "fecha_publicacion": "2026-11-29T22:00:00-06:00",
+      "fecha_vigencia": "2026-11-30T23:59:00-06:00",
+      "fuente": "Pagina Central",
       "id": "ALERTA_006",
       "prioridad": "media",
-      "titulo": "Tormenta invernal: fin de semana con minimas de 0 a 5 grados y posible nieve en zonas altas de Guanajuato",
-      "ubicacion": "Leon, Guanajuato y zonas serranas del estado",
-      "url": "https://www.milenio.com/el-clima/clima-en-mexico-hoy-28-noviembre-2026-efectos-tormenta-invernal"
+      "titulo": "Motociclista grave tras chocar contra un taxi en Torres Landa y Paseo de Jerez; se arma pelea campal",
+      "ubicacion": "Blvd. Juan Jose Torres Landa y Paseo de Jerez, colonia Jardines de Jerez",
+      "url": "https://paginacentral.com.mx/nota-roja/2026/nov/29/moto-se-impacta-contra-taxi-en-crucero-de-leon-y-se-arma-pelea-campal-69551.html"
+    },
+    {
+      "categoria": "trafico",
+      "descripcion": "La noche del domingo 29 de noviembre, un motociclista resulto gravemente herido tras verse involucrado en un accidente con una pipa sobre la carretera Leon-Cueramaro, a la altura de la comunidad de Los Arcos. De acuerdo con los primeros reportes, la pipa salia de un establecimiento para incorporarse a la carretera cuando ocurrio el impacto con una motocicleta verde con negro de 150 centimetros cubicos. El motociclista fue trasladado a un hospital en condiciones criticas y, de manera extraoficial, trascendio que perdio la vida mientras recibia atencion medica. El conductor de la pipa huyo del lugar dejando abandonada la unidad, que fue asegurada por las autoridades.",
+      "emoji": "🏍️",
+      "fecha_publicacion": "2026-11-29T21:00:00-06:00",
+      "fecha_vigencia": "2026-11-30T23:59:00-06:00",
+      "fuente": "UM Noticias",
+      "id": "ALERTA_007",
+      "prioridad": "alta",
+      "titulo": "Motociclista en estado critico tras accidente con una pipa en carretera Leon-Cueramaro",
+      "ubicacion": "Carretera Leon-Cueramaro, a la altura de la comunidad de Los Arcos",
+      "url": "https://umnoticias.com.mx/motociclista-sufre-grave-accidente-contra-una-pipa-en-leon/"
     }
   ],
   "categorias": {
     "clima": {
       "color": "#4CAF50",
-      "emoji": "🌤️",
+      "emoji": "🌦️",
       "nombre": "Clima y Ambiente"
     },
     "eventos": {
@@ -122,6 +135,6 @@
       "nombre": "Precaucion"
     }
   },
-  "total_alertas": 6,
-  "ultima_actualizacion": "2026-11-28T10:00:00-06:00"
+  "total_alertas": 7,
+  "ultima_actualizacion": "2026-11-30T10:00:00-06:00"
 }
