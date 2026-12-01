@@ -1,101 +1,101 @@
 {
   "alertas": [
     {
-      "categoria": "clima",
-      "descripcion": "La manana de este lunes 30 de noviembre, a las 07:36 horas, se registro un sismo de magnitud preliminar 6.8 con epicentro a 30 kilometros al suroeste de Tonala, Chiapas, y una profundidad estimada de 80 kilometros, segun el Servicio Sismologico Nacional. Telefonos celulares en varios municipios de Guanajuato, entre ellos Leon, recibieron la alerta sismica a traves del sistema de notificaciones de emergencia. En Guanajuato no se percibio el movimiento de forma generalizada y hasta el momento no se reportan danos. Proteccion Civil mantiene la revision de inmuebles y se recomienda conservar la calma, identificar rutas de evacuacion y mantenerse atento a los canales oficiales.",
-      "emoji": "🌎",
-      "fecha_publicacion": "2026-11-30T07:36:00-06:00",
-      "fecha_vigencia": "2026-11-30T23:59:00-06:00",
-      "fuente": "Azteca Bajio / Servicio Sismologico Nacional",
+      "categoria": "trafico",
+      "descripcion": "Una manifestacion de productores ladrilleros mantiene completamente cerrada la circulacion en ambos sentidos del Eje Metropolitano, a la altura del entronque con el camino a Duarte, cerca de la comunidad de Loza de los Padres y del bulevar Canaveral. El bloqueo genera largas filas de automoviles y unidades de carga, ademas de trafico de moderado a pesado en los accesos a Duarte y en vialidades proximas a Villas de San Juan. Se recomienda evitar la zona y buscar rutas alternas hacia el sur o el centro de la ciudad.",
+      "emoji": "🚧",
+      "fecha_publicacion": "2026-12-01T08:00:00-06:00",
+      "fecha_vigencia": "2026-12-01T23:59:00-06:00",
+      "fuente": "Telediario Bajio",
       "id": "ALERTA_001",
-      "prioridad": "media",
-      "titulo": "Sismo de 6.8 en Chiapas activa la alerta sismica en celulares de Guanajuato",
-      "ubicacion": "Leon, Guanajuato y varios municipios del estado",
-      "url": "https://www.aztecabajio.com/noticias/alerta-sismica-se-activa-en-celulares-de-municipios-de-guanajuato-por-sismo-de-68-hoy-30-de-noviembre-2026/"
+      "prioridad": "alta",
+      "titulo": "Bloqueo total en el Eje Metropolitano por manifestacion de ladrilleros",
+      "ubicacion": "Eje Metropolitano a la altura del camino a Duarte, Loza de los Padres",
+      "url": "https://amp.telediario.mx/comunidad/ladrilleros-bloquean-eje-metropolitano-leon-hoy-1-diciembre-2026"
     },
     {
       "categoria": "trafico",
-      "descripcion": "La noche del domingo 29 de noviembre, alrededor de las 23:00 horas, una camioneta blanca termino volcada sobre el bulevar Vicente Valtierra, en el cruce con la calle Herreros, colonia El Coecillo, en Leon. Segun los primeros reportes, los ocupantes de la camioneta presuntamente intentaron escapar tras un atropellamiento en la colonia San Felipe de Jesus; durante la huida chocaron contra varias unidades y la camioneta termino con las llantas hacia arriba. Al menos cuatro personas resultaron lesionadas, una de ellas en estado critico, y hubo danos materiales en distintos puntos del bulevar. Autoridades de transito y paramedicos atendieron la zona; se recomienda extremar precauciones al circular por Vicente Valtierra.",
-      "emoji": "🚗",
-      "fecha_publicacion": "2026-11-30T08:54:00-06:00",
-      "fecha_vigencia": "2026-11-30T23:59:00-06:00",
+      "descripcion": "La manana de este martes 1 de diciembre, dos camiones de transporte publico chocaron por alcance sobre el bulevar Vicente Valtierra, en el cruce con la calle Torcaza, antes de llegar a Plaza Obelisco, en direccion al bulevar Hilario Medina. Al menos siete personas fueron trasladadas a recibir atencion medica; segun la informacion inicial, ninguna se encontraba en estado grave. El percance provoco congestionamiento vial en la zona.",
+      "emoji": "🚌",
+      "fecha_publicacion": "2026-12-01T08:46:00-06:00",
+      "fecha_vigencia": "2026-12-01T23:59:00-06:00",
       "fuente": "Azteca Bajio",
       "id": "ALERTA_002",
       "prioridad": "alta",
-      "titulo": "Volcadura en Blvd. Vicente Valtierra deja cuatro lesionados, uno en estado critico",
-      "ubicacion": "Blvd. Vicente Valtierra y calle Herreros, colonia El Coecillo",
-      "url": "https://www.aztecabajio.com/noticias/volcadura-en-bulevar-vicente-valtierra-en-leon-deja-cuatro-lesionados-uno-esta-en-estado-critico/"
+      "titulo": "Choque entre dos camiones de transporte publico en Blvd. Vicente Valtierra deja siete lesionados",
+      "ubicacion": "Blvd. Vicente Valtierra y calle Torcaza, antes de Plaza Obelisco",
+      "url": "https://www.aztecabajio.com/noticias/choque-entre-camiones-de-transporte-publico-en-vicente-valtierra-leon-deja-varios-lesionados-hoy-1-de-diciembre-2026/"
+    },
+    {
+      "categoria": "seguridad",
+      "descripcion": "Un ataque armado dejo un hombre de 42 anos sin vida y dos personas lesionadas, entre ellas un nino de apenas tres anos y un joven de 18 anos, la noche del lunes 30 de noviembre en la calle Historiadores, entre el bulevar Francisco Villa y la calle Alegria, en la colonia San Jose de Cementos. Sujetos armados que viajaban en motocicleta dispararon contra varias personas reunidas afuera de una vivienda; vecinos reportaron entre cinco y siete detonaciones. Los lesionados fueron trasladados a un hospital por sus propios medios.",
+      "emoji": "🚨",
+      "fecha_publicacion": "2026-11-30T21:00:00-06:00",
+      "fecha_vigencia": "2026-12-02T23:59:00-06:00",
+      "fuente": "Azteca Bajio",
+      "id": "ALERTA_003",
+      "prioridad": "alta",
+      "titulo": "Ataque armado en la colonia Cementos deja un muerto y dos lesionados, entre ellos un nino de 3 anos",
+      "ubicacion": "Calle Historiadores entre Blvd. Francisco Villa y calle Alegria, colonia San Jose de Cementos",
+      "url": "https://www.aztecabajio.com/noticias/agresion-en-la-colonia-cementos-de-leon-deja-un-hombre-fallecido-y-dos-lesionados/"
+    },
+    {
+      "categoria": "seguridad",
+      "descripcion": "La tarde del lunes 30 de noviembre se registro un fuerte incendio en un departamento ubicado en la colonia Buenos Aires. El siniestro, reportado al 911, movilizo a los cuerpos de emergencia y provoco el cierre de la circulacion en el bulevar Wigberto Jimenez Moreno, en sentido del bulevar Torres Landa hacia Timoteo Lozano, con congestionamiento en la zona. Hasta el momento no hay reportes de personas lesionadas ni datos sobre danos estructurales.",
+      "emoji": "🔥",
+      "fecha_publicacion": "2026-11-30T17:00:00-06:00",
+      "fecha_vigencia": "2026-12-01T23:59:00-06:00",
+      "fuente": "Azteca Bajio",
+      "id": "ALERTA_004",
+      "prioridad": "alta",
+      "titulo": "Incendio en departamento de la colonia Buenos Aires cierra el Blvd. Wigberto Jimenez Moreno",
+      "ubicacion": "Blvd. Wigberto Jimenez Moreno, colonia Buenos Aires",
+      "url": "https://www.aztecabajio.com/noticias/incendio-en-departamento-de-la-colonia-buenos-aires-provoca-cierre-vial-en-el-bulevar-wigberto-jimenez-moreno-leon/"
     },
     {
       "categoria": "trafico",
-      "descripcion": "La manana de este lunes 30 de noviembre se registro un accidente vial sobre la carretera federal 45, en el tramo Irapuato-Silao, pasando el Parque Industrial FIPASI, con direccion hacia Leon. El percance genera trafico pesado para los automovilistas que circulan por la zona. Hasta el momento no se cuenta con informacion confirmada sobre personas lesionadas ni sobre las causas del accidente. Se recomienda a los conductores reducir la velocidad, mantener distancia entre vehiculos y considerar vias alternas como el Eje Metropolitano.",
+      "descripcion": "Un choque entre una camioneta y una tolva provoco trafico pesado la tarde del lunes 30 de noviembre sobre el bulevar San Juan Bosco, frente a la calle Canada Zambeze, a la altura del fraccionamiento La Foresta. La mayor carga vehicular se registra en sentido de sur a norte, hacia la zona de Antorcha, con avance lento e intermitente. Como ruta alterna, Paseo de los Insurgentes mantiene flujo vehicular en ambos sentidos. No se ha confirmado si hubo personas lesionadas.",
       "emoji": "🚗",
-      "fecha_publicacion": "2026-11-30T08:00:00-06:00",
-      "fecha_vigencia": "2026-11-30T23:59:00-06:00",
-      "fuente": "Azteca Bajio",
-      "id": "ALERTA_003",
-      "prioridad": "media",
-      "titulo": "Accidente en carretera Irapuato-Silao provoca trafico pesado rumbo a Leon este lunes",
-      "ubicacion": "Carretera federal 45 Irapuato-Silao, pasando Parque Industrial FIPASI, direccion a Leon",
-      "url": "https://www.aztecabajio.com/noticias/accidente-en-carretera-irapuato-silao-provoca-trafico-pesado-rumbo-a-leon-este-lunes-30-noviembre-2026/"
-    },
-    {
-      "categoria": "seguridad",
-      "descripcion": "Minutos antes de las 18:00 horas del domingo 29 de noviembre, un hombre de 34 anos resulto herido de bala tras una discusion vial sobre el libramiento Jose Maria Morelos, cerca del cruce con el bulevar Miguel Hidalgo, a la altura de la colonia Arboledas de Ibarrilla. Jose Carlos conducia una camioneta Nissan Frontier acompanado de su esposa, su hija y su suegra, cuando discutio con el conductor de una camioneta Volkswagen Saveiro blanca; al bajar de su vehiculo, el otro conductor le disparo en al menos tres ocasiones y escapo. Herido, con dos impactos en abdomen y brazo derecho, condujo hasta su domicilio, donde pidio apoyo al 911. La Policia Municipal desplego un operativo y localizo abandonada la camioneta Saveiro en la colonia Punta Nogal; la Fiscalia investiga el caso.",
-      "emoji": "🚨",
-      "fecha_publicacion": "2026-11-29T18:00:00-06:00",
-      "fecha_vigencia": "2026-11-30T23:59:00-06:00",
-      "fuente": "Periodico AM",
-      "id": "ALERTA_004",
-      "prioridad": "alta",
-      "titulo": "Conductor baleado tras discusion vial en el Libramiento Jose Maria Morelos",
-      "ubicacion": "Libramiento Jose Maria Morelos y Blvd. Miguel Hidalgo, colonia Arboledas de Ibarrilla",
-      "url": "https://www.am.com.mx/leon/2026/11/29/discusion-vial-termina-con-jose-carlos-baleado-en-leon-condujo-herido-hasta-su-casa-1871973.html"
-    },
-    {
-      "categoria": "seguridad",
-      "descripcion": "La tarde del domingo 29 de noviembre se registro un incendio al interior de una vivienda ubicada en la calle Torneros de Echeveste, en la colonia Hacienda Echeveste, en Leon. Vecinos alertaron por una densa columna de humo visible en el cielo y elementos del Cuerpo de Bomberos y de Proteccion Civil acudieron al domicilio para sofocar el fuego. El incendio consumio una cama, ropa, un sillon y diverso mueblaje, ademas de danar la estructura del inmueble y un ventanal. No se reportaron personas lesionadas y las causas del fuego aun se desconocen.",
-      "emoji": "🔥",
-      "fecha_publicacion": "2026-11-29T18:30:00-06:00",
-      "fecha_vigencia": "2026-11-30T23:59:00-06:00",
+      "fecha_publicacion": "2026-11-30T14:14:00-06:00",
+      "fecha_vigencia": "2026-12-01T23:59:00-06:00",
       "fuente": "Azteca Bajio",
       "id": "ALERTA_005",
       "prioridad": "media",
-      "titulo": "Incendio en vivienda de la colonia Hacienda Echeveste moviliza a Bomberos",
-      "ubicacion": "Calle Torneros de Echeveste, colonia Hacienda Echeveste",
-      "url": "https://www.aztecabajio.com/noticias/incendio-en-vivienda-de-hacienda-de-echeveste-moviliza-a-bomberos-en-leon-hoy-29-de-noviembre/"
+      "titulo": "Choque entre camioneta y tolva provoca trafico pesado en Blvd. San Juan Bosco",
+      "ubicacion": "Blvd. San Juan Bosco frente a calle Canada Zambeze, fraccionamiento La Foresta",
+      "url": "https://www.aztecabajio.com/noticias/choque-entre-camioneta-y-tolva-provoca-trafico-pesado-en-bulevar-san-juan-bosco-en-leon-hoy-lunes-30-de-noviembre/"
     },
     {
       "categoria": "trafico",
-      "descripcion": "Cerca de las 22:00 horas del domingo 29 de noviembre, un motociclista de 57 anos resulto gravemente herido al impactarse contra un taxi en el cruce del bulevar Juan Jose Torres Landa con Paseo de Jerez, a la altura de la colonia Jardines de Jerez. Segun los reportes, el motociclista presuntamente se paso el semaforo en rojo, circulaba a exceso de velocidad y presentaba aliento alcoholico; el taxista y sus dos pasajeros resultaron ilesos. Mientras los socorristas atendian al herido, un grupo de jovenes agredio al taxi y se armo una pelea campal en pleno bulevar, que fue controlada por agentes de policia. El motociclista fue trasladado a un hospital y el taxista quedo detenido para las investigaciones.",
+      "descripcion": "Un accidente entre una unidad del transporte publico de la ruta 81 y una motocicleta dejo dos personas lesionadas la manana del lunes 30 de noviembre en el cruce de las calles Sartre y Russell, en la colonia Montanas del Sol. Al lugar llegaron elementos de Policia Municipal, Proteccion Civil y Bomberos para atender a los lesionados. El reporte se origino por aviso ciudadano en grupos de WhatsApp.",
       "emoji": "🏍️",
-      "fecha_publicacion": "2026-11-29T22:00:00-06:00",
-      "fecha_vigencia": "2026-11-30T23:59:00-06:00",
+      "fecha_publicacion": "2026-11-30T12:30:00-06:00",
+      "fecha_vigencia": "2026-12-01T23:59:00-06:00",
       "fuente": "Pagina Central",
       "id": "ALERTA_006",
       "prioridad": "media",
-      "titulo": "Motociclista grave tras chocar contra un taxi en Torres Landa y Paseo de Jerez; se arma pelea campal",
-      "ubicacion": "Blvd. Juan Jose Torres Landa y Paseo de Jerez, colonia Jardines de Jerez",
-      "url": "https://paginacentral.com.mx/nota-roja/2026/nov/29/moto-se-impacta-contra-taxi-en-crucero-de-leon-y-se-arma-pelea-campal-69551.html"
+      "titulo": "Accidente entre ruta 81 y motocicleta deja dos lesionados en la colonia Montanas del Sol",
+      "ubicacion": "Calles Sartre y Russell, colonia Montanas del Sol",
+      "url": "https://paginacentral.com.mx/nota-roja/2026/nov/30/golpazo-ruta-de-camion-y-moto-se-encontraron-en-cruce-de-calles-y-una-mujer-salio-volando-69560.html"
     },
     {
-      "categoria": "trafico",
-      "descripcion": "La noche del domingo 29 de noviembre, un motociclista resulto gravemente herido tras verse involucrado en un accidente con una pipa sobre la carretera Leon-Cueramaro, a la altura de la comunidad de Los Arcos. De acuerdo con los primeros reportes, la pipa salia de un establecimiento para incorporarse a la carretera cuando ocurrio el impacto con una motocicleta verde con negro de 150 centimetros cubicos. El motociclista fue trasladado a un hospital en condiciones criticas y, de manera extraoficial, trascendio que perdio la vida mientras recibia atencion medica. El conductor de la pipa huyo del lugar dejando abandonada la unidad, que fue asegurada por las autoridades.",
-      "emoji": "🏍️",
-      "fecha_publicacion": "2026-11-29T21:00:00-06:00",
-      "fecha_vigencia": "2026-11-30T23:59:00-06:00",
-      "fuente": "UM Noticias",
+      "categoria": "clima",
+      "descripcion": "Este martes 1 de diciembre se espera un dia soleado en Leon, con maxima de 24 grados y minima de 6 grados, sin probabilidad de lluvia y sin alertas meteorologicas emitidas para la zona. El amanecer sera frio, con temperaturas cercanas a los 6-7 grados en las primeras horas, por lo que se recomienda abrigarse al salir temprano. La calidad del aire es moderada, con indice AQI de 59 y PM2.5 como contaminante principal.",
+      "emoji": "🌤️",
+      "fecha_publicacion": "2026-12-01T09:00:00-06:00",
+      "fecha_vigencia": "2026-12-01T23:59:00-06:00",
+      "fuente": "Weather.com",
       "id": "ALERTA_007",
-      "prioridad": "alta",
-      "titulo": "Motociclista en estado critico tras accidente con una pipa en carretera Leon-Cueramaro",
-      "ubicacion": "Carretera Leon-Cueramaro, a la altura de la comunidad de Los Arcos",
-      "url": "https://umnoticias.com.mx/motociclista-sufre-grave-accidente-contra-una-pipa-en-leon/"
+      "prioridad": "baja",
+      "titulo": "Martes soleado en Leon con minima de 6 grados y sin alertas meteorologicas vigentes",
+      "ubicacion": "Leon, Guanajuato",
+      "url": "https://weather.com/mx/gto/city/leon/hourbyhour"
     }
   ],
   "categorias": {
     "clima": {
       "color": "#4CAF50",
-      "emoji": "🌦️",
+      "emoji": "🌤️",
       "nombre": "Clima y Ambiente"
     },
     "eventos": {
@@ -136,5 +136,5 @@
     }
   },
   "total_alertas": 7,
-  "ultima_actualizacion": "2026-11-30T10:00:00-06:00"
+  "ultima_actualizacion": "2026-12-01T10:00:00-06:00"
 }
