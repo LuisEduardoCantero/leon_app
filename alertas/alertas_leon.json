@@ -28,16 +28,16 @@
     },
     {
       "categoria": "trafico",
-      "descripcion": "La tarde del martes 1 de diciembre se registro un accidente vial entre una camioneta y un camion a la altura de la glorieta del bulevar San Juan Bosco, en Leon. El percance provoco una fuerte carga vehicular para quienes circulan por la zona. Hasta el momento de los primeros reportes no se habia confirmado la presencia de autoridades en el lugar ni personas lesionadas. Se recomienda manejar con precaucion, reducir la velocidad y considerar demoras al transitar por el bulevar.",
-      "emoji": "🚗",
-      "fecha_publicacion": "2026-12-01T17:57:00-06:00",
+      "descripcion": "La tarde del martes 1 de diciembre, alrededor de las 17:00 horas, un adulto mayor que viajaba en una bicicleta electrica fue atropellado sobre el bulevar Constelaciones, en la colonia Villas de San Juan, en Leon. Tras el incidente se solicito la presencia de las autoridades, que ya se encuentran en el lugar atendiendo el reporte. Hasta el momento no se han dado a conocer detalles sobre el estado de salud de la persona lesionada ni las circunstancias en las que ocurrio el atropellamiento. Se recomienda a los automovilistas circular con precaucion por la zona.",
+      "emoji": "🚶",
+      "fecha_publicacion": "2026-12-01T17:00:00-06:00",
       "fecha_vigencia": "2026-12-02T23:59:00-06:00",
       "fuente": "Azteca Bajio",
       "id": "ALERTA_003",
       "prioridad": "media",
-      "titulo": "Choque entre camioneta y camion provoca carga vehicular en la glorieta de Blvd. San Juan Bosco",
-      "ubicacion": "Glorieta del Blvd. San Juan Bosco",
-      "url": "https://www.aztecabajio.com/noticias/reportan-un-accidente-vial-entre-una-camioneta-y-un-camion-en-la-glorieta-del-bulevar-san-juan-bosco-en-leon-guanajuato-la-circulacion-presenta-carga-vehicular/"
+      "titulo": "Adulto mayor atropellado en bicicleta electrica en Blvd. Constelaciones, Villas de San Juan",
+      "ubicacion": "Blvd. Constelaciones, colonia Villas de San Juan",
+      "url": "https://www.aztecabajio.com/noticias/reportan-a-un-adulto-mayor-sobre-el-bulevar-constelaciones-en-la-colonia-villas-de-san-juan-en-leon-guanajuato-hoy-01-de-diciembre/"
     },
     {
       "categoria": "seguridad",
@@ -66,13 +66,26 @@
       "url": "https://www.aztecabajio.com/noticias/hombre-termina-en-el-hospital-tras-impactante-choque-en-colonia-jardines-de-jerez-leon-deja-cuantiosos-danos-materiales/"
     },
     {
+      "categoria": "trafico",
+      "descripcion": "Los accidentes de motocicleta van en aumento en Leon: en solo tres dias se registraron tres casos graves. El sabado 29 de noviembre un motociclista resulto grave tras chocar contra un taxi en el cruce de Torres Landa y Paseo de Jerez, en Jardines de Jerez; esa misma noche otro motociclista quedo en estado critico tras un accidente con una pipa en la carretera Leon-Cueramaro, a la altura de Los Arcos, cuyo conductor huyo; y el lunes 30 de noviembre un accidente entre una unidad de la ruta 81 y una motocicleta dejo dos personas lesionadas en la colonia Montanas del Sol. La tendencia la confirman las cifras oficiales: segun un reporte de Milenio del 16 de noviembre de 2026, de enero a septiembre de 2026 Guanajuato registro 783 muertes viales y mas de 5,500 accidentes de motocicleta, con cerca de 8,000 lesionados y unas 600 defunciones relacionadas; Leon esta entre los municipios de mayor incidencia y con tendencia creciente, y hasta octubre de 2026 ya sumaba 62 personas fallecidas en accidentes vehiculares, por encima de las 52 de todo 2025. Nuestras Noticias Bajio estimo el 26 de noviembre un alza de alrededor del 20% de 2025 a 2026 en accidentes de motociclistas. Se recomienda a los motociclistas usar casco certificado y respetar los limites de velocidad, y a los automovilistas extremar precauciones al compartir la vialidad con motocicletas.",
+      "emoji": "🏍️",
+      "fecha_publicacion": "2026-12-02T10:00:00-06:00",
+      "fecha_vigencia": "2026-12-03T23:59:00-06:00",
+      "fuente": "Milenio / Nuestras Noticias Bajio",
+      "id": "ALERTA_006",
+      "prioridad": "alta",
+      "titulo": "Aumentan los accidentes de motocicleta en Leon: tres casos graves en tres dias y cifras estatales al alza",
+      "ubicacion": "Leon, Guanajuato",
+      "url": "https://www.milenio.com/comunidad/accidentes-viales-en-guanajuato-dejan-87-muertes-al-mes-en-2026"
+    },
+    {
       "categoria": "clima",
       "descripcion": "Este miercoles 2 de diciembre Leon amanecio despejado y se espera un dia soleado, con maxima de 24 grados y minima de 9 grados durante la noche, sin probabilidad de lluvia. No hay alertas meteorologicas vigentes para la ciudad. La calidad del aire es moderada, con indice AQI de 53 y PM2.5 como contaminante principal. Se recomienda abrigarse por la manana y la noche por el descenso termico.",
       "emoji": "☀️",
       "fecha_publicacion": "2026-12-02T09:00:00-06:00",
       "fecha_vigencia": "2026-12-02T23:59:00-06:00",
       "fuente": "weather.com",
-      "id": "ALERTA_006",
+      "id": "ALERTA_007",
       "prioridad": "baja",
       "titulo": "Miercoles soleado en Leon con maxima de 24 grados, minima de 9 y sin alertas meteorologicas vigentes",
       "ubicacion": "Leon, Guanajuato",
@@ -122,6 +135,6 @@
       "nombre": "Precaucion"
     }
   },
-  "total_alertas": 6,
-  "ultima_actualizacion": "2026-12-02T10:00:00-06:00"
+  "total_alertas": 7,
+  "ultima_actualizacion": "2026-12-02T12:30:00-06:00"
 }
