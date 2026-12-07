@@ -2,79 +2,53 @@
   "alertas": [
     {
       "categoria": "trafico",
-      "descripcion": "La tarde del viernes 4 de diciembre, alrededor de las 13:30 horas, una camioneta de redilas que transportaba desechos de piel para la industria del calzado se impacto contra el muro de contencion del puente vehicular del Libramiento Jose Maria Morelos, a la altura de la calle Oxigeno y el cruce con el bulevar Antonio Madrazo, en la zona de El Condado Plus. Segun los reportes, una llanta delantera se desprendio y el conductor perdio el control; la unidad choco primero contra un poste de alumbrado y luego contra la base del puente. En la caja viajaban una familia, entre ellos menores de edad, quienes salieron proyectados al pavimento. Al menos ocho personas resultaron lesionadas, entre ellas un bebe de tres meses, una mujer de 42 anos y el conductor, Rodolfo, de 34 anos, quien quedo prensado y fue liberado con equipo hidraulico; durante su traslado al hospital presento un paro y los medicos lograron reanimarlo. Tres personas fueron reportadas en estado grave. La lateral del Libramiento Morelos quedo cerrada en sentido poniente a oriente, desde bulevar Ibarrilla hasta Antonio Madrazo, con fuerte carga vehicular hacia la salida a Silao.",
+      "descripcion": "La modernizacion del bulevar Adolfo Lopez Mateos en Leon abre un nuevo frente de trabajo a partir de este lunes 7 de diciembre, en el tramo entre la avenida Los Carcamos y el bulevar Morelos, para acelerar la renovacion de la infraestructura hidraulica. Mas de 80 trabajadores participan en las obras, que se suman a las intervenciones ya en curso en otros puntos del bulevar, como el tramo de Camino a la Presa hacia el bulevar Juan Alonso de Torres. Durante las intervenciones permanecera disponible un carril para el transito vehicular y se garantizara el acceso peatonal a viviendas, negocios y comercios de la zona. El Gobierno Municipal estima que los tramos actualmente intervenidos queden habilitados a la circulacion en aproximadamente cuatro meses. Se recomienda anticipar los traslados y usar vias alternas como Torres Landa, La Luz, Bocanegra, Vicente Valtierra, Timoteo Lozano y Delta.",
       "emoji": "🚗",
-      "fecha_publicacion": "2026-12-04T13:30:00-06:00",
-      "fecha_vigencia": "2026-12-05T23:59:00-06:00",
-      "fuente": "Azteca Bajio",
+      "fecha_publicacion": "2026-12-06T17:01:00-06:00",
+      "fecha_vigencia": "2027-04-07T23:59:00-06:00",
+      "fuente": "NotiBajio / Gobierno Municipal de Leon",
       "id": "ALERTA_001",
-      "prioridad": "alta",
-      "titulo": "Choque contra muro de contencion en Libramiento Morelos deja al menos ocho lesionados, entre ellos un bebe de 3 meses",
-      "ubicacion": "Libramiento Jose Maria Morelos, a la altura de la calle Oxigeno y el puente del bulevar Antonio Madrazo, El Condado Plus",
-      "url": "https://www.aztecabajio.com/noticias/impacto-en-el-libramiento-jose-maria-morelos-en-leon-dejo-8-personas-con-incidentes-el-conductor-fallecio-pero-despues-fue-reanimado/"
+      "prioridad": "media",
+      "titulo": "Nuevo frente de obras en Blvd. Lopez Mateos desde hoy 7 de diciembre, entre Los Carcamos y Morelos",
+      "ubicacion": "Blvd. Adolfo Lopez Mateos entre avenida Los Carcamos y bulevar Morelos",
+      "url": "https://notibajio.mx/amplian-obras-del-bulevar-lopez-mateos-en-leon-habra-nuevos-cierres-desde-el-7-de-diciembre/"
     },
     {
-      "categoria": "seguridad",
-      "descripcion": "La tarde del viernes 4 de diciembre se registro un incendio a un costado de la Central de Autobuses de Leon, aparentemente en las instalaciones de un establecimiento de hamburguesas. Elementos del Cuerpo de Bomberos acudieron al lugar para controlar las llamas. Como medida preventiva, las autoridades cerraron la circulacion en ambos sentidos del bulevar Hilario Medina, en el tramo entre la calle Espanita y la calle La Luz, para permitir el trabajo de los cuerpos de emergencia y evitar riesgos a los automovilistas. Se recomienda evitar la zona y buscar vias alternas mientras continuan las labores de atencion. Hasta el momento no se han dado a conocer las causas del incendio ni personas lesionadas.",
-      "emoji": "🚨",
-      "fecha_publicacion": "2026-12-04T17:45:00-06:00",
-      "fecha_vigencia": "2026-12-05T23:59:00-06:00",
-      "fuente": "Azteca Bajio",
+      "categoria": "eventos",
+      "descripcion": "Los preparativos para la Feria Estatal de Leon 2027 modificaran la movilidad en la zona de Explora durante diciembre. El Parque Urbano recibira visitantes por ultimo dia el domingo 13 de diciembre y permanecera cerrado a partir del lunes 14 de diciembre para los trabajos de montaje y logistica. Ademas, a partir del lunes 21 de diciembre se cerraran a la circulacion el bulevar Vasco de Quiroga, a la altura de la calle Olimpo, y el Paseo de los Ninos, desde el bulevar Vasco de Quiroga hasta el Arco de Explora, antes de llegar al bulevar Francisco Villa. Ambas vialidades recuperaran su circulacion habitual el 15 de febrero de 2027, y el Parque Urbano reabrira el 2 de marzo de 2027. La Feria Estatal de Leon 2027 se realizara del 8 de enero al 4 de febrero de 2027. Se recomienda tomar precauciones y planear rutas alternas en la zona del recinto ferial.",
+      "emoji": "🎉",
+      "fecha_publicacion": "2026-12-06T12:00:00-06:00",
+      "fecha_vigencia": "2027-02-15T23:59:00-06:00",
+      "fuente": "Periodico Correo",
       "id": "ALERTA_002",
-      "prioridad": "alta",
-      "titulo": "Incendio junto a la Central de Autobuses cierra el Blvd. Hilario Medina en ambos sentidos",
-      "ubicacion": "Bulevar Hilario Medina entre calle Espanita y calle La Luz, junto a la Central de Autobuses",
-      "url": "https://www.aztecabajio.com/noticias/se-registra-fuego-a-un-costado-de-la-central-de-autobuses-de-leon-bomberos-ya-trabajan-para-controlar-las-llamas/"
-    },
-    {
-      "categoria": "trafico",
-      "descripcion": "La noche del viernes 4 de diciembre, un trailer sufrio un accidente sobre el bulevar Juan Jose Torres Landa Oriente, en Leon, cuando su remolque trasero se desmonto y quedo sobre la vialidad, lo que genera complicaciones en la circulacion y trafico pesado en la zona. La aplicacion Waze reporta una velocidad media de 16 kilometros por hora en el tramo afectado, con un tiempo estimado de recorrido de cinco minutos. Ademas, fue cerrada la vuelta de Torres Landa hacia San Pedro, por lo que los conductores deben considerar otras opciones para continuar su recorrido. Se recomienda reducir la velocidad y anticipar demoras al circular por la zona.",
-      "emoji": "🚗",
-      "fecha_publicacion": "2026-12-04T20:32:00-06:00",
-      "fecha_vigencia": "2026-12-05T23:59:00-06:00",
-      "fuente": "Azteca Bajio",
-      "id": "ALERTA_003",
       "prioridad": "media",
-      "titulo": "Accidente de trailer en Blvd. Torres Landa provoca trafico pesado y cierra la vuelta hacia San Pedro",
-      "ubicacion": "Bulevar Juan Jose Torres Landa Oriente, Leon",
-      "url": "https://www.aztecabajio.com/noticias/accidente-de-trailer-en-el-bulevar-juan-jose-torres-landa-en-leon-hoy-04-de-diciembre-provoca-trafico-pesado-y-el-cierre-de-la-vuelta-hacia-san-pedro/"
-    },
-    {
-      "categoria": "trafico",
-      "descripcion": "La noche del viernes 4 de diciembre, un tractocamion y una motocicleta protagonizaron un aparatoso accidente sobre el bulevar Delta, en el cruce con la calle Jerez de Guadalupe, cerca de las zonas de Parques de la Noria y Jerez. La motocicleta termino debajo de un tractocamion Volvo blanco, cuyo conductor presuntamente manejaba en estado de ebriedad. Paramedicos del Cuerpo de Bomberos atendieron a las personas lesionadas, quienes presentaban golpes y posibles fracturas, sin que fueran consideradas de gravedad. Elementos de la Policia Vial intervinieron para atender el accidente y agilizar el traslado de los lesionados a un hospital. El conductor del tractocamion fue detenido por presuntamente encontrarse bajo los efectos del alcohol.",
-      "emoji": "🚗",
-      "fecha_publicacion": "2026-12-04T22:13:00-06:00",
-      "fecha_vigencia": "2026-12-05T23:59:00-06:00",
-      "fuente": "Pagina Central",
-      "id": "ALERTA_004",
-      "prioridad": "media",
-      "titulo": "Tractocamion aplasta motocicleta en Blvd. Delta; detienen al conductor por presunta ebriedad",
-      "ubicacion": "Bulevar Delta y calle Jerez de Guadalupe, cerca de Parques de la Noria y Jerez",
-      "url": "https://paginacentral.com.mx/nota-roja/2026/dec/04/los-prenso-con-todo-y-moto-tractocamion-aplasta-motocicleta-69694.html"
+      "titulo": "Cierres viales por preparativos de la Feria Estatal de Leon 2027: Parque Urbano y dos vialidades de Explora",
+      "ubicacion": "Blvd. Vasco de Quiroga y Paseo de los Ninos, zona de Explora; Parque Urbano",
+      "url": "https://periodicocorreo.com.mx/leon/2026/dec/06/advierten-cierres-en-leon-por-preparativos-de-la-feria-estatal-2027-que-calles-se-cerraran-173267.html"
     },
     {
       "categoria": "seguridad",
-      "descripcion": "La manana de este sabado 5 de diciembre, un joven que presentaba una lesion por arma de fuego llego corriendo a su domicilio para pedir auxilio, en el cruce de las calles Rosario y Mexicali, en Leon. El hecho movilizo a policias municipales, bomberos, Guardia Nacional y el Ejercito mexicano. Segun la informacion preliminar, la lesion aparentemente no era de gravedad. Una ambulancia del municipio de Leon traslado al joven para recibir atencion especializada. Las autoridades mantienen abiertas las indagatorias para esclarecer donde y como ocurrio la agresion.",
+      "descripcion": "Un hombre identificado como Jose Manuel 'N' fue detenido por elementos de la Policia Municipal de Leon luego de presuntamente despojar a punta de pistola de una suma cercana a los 700 mil pesos en efectivo a un ciudadano que acababa de realizar un retiro en una sucursal bancaria. Los hechos ocurrieron alrededor del mediodia del viernes 4 de diciembre sobre el bulevar Paseo de los Insurgentes: el presunto agresor intercepto al cuentahabiente, lo amago con un arma de fuego y huyo a bordo de una motocicleta. Operadores del C4 lo ubicaron mediante el sistema de videovigilancia urbana y la persecucion concluyo sobre el bulevar Manuel Lopez Sanabria, donde el sospechoso cayo de la motocicleta y fue asegurado. Le encontraron los fajos de billetes, un revolver abastecido con un cartucho util y tres casquillos percutidos, ademas de la motocicleta. El detenido, el dinero, el arma y el vehiculo quedaron a disposicion de la Fiscalia General del Estado de Guanajuato.",
       "emoji": "🚨",
-      "fecha_publicacion": "2026-12-05T08:18:00-06:00",
-      "fecha_vigencia": "2026-12-05T23:59:00-06:00",
-      "fuente": "Pagina Central",
-      "id": "ALERTA_005",
-      "prioridad": "media",
-      "titulo": "Joven herido de bala llega corriendo a pedir ayuda a su domicilio en calles Rosario y Mexicali",
-      "ubicacion": "Cruce de las calles Rosario y Mexicali, Leon",
-      "url": "https://paginacentral.com.mx/nota-roja/2026/dec/05/llego-corriendo-y-ensangrentado-joven-pide-ayuda-tras-recibir-un-balazo-69696.html"
+      "fecha_publicacion": "2026-12-06T16:32:00-06:00",
+      "fecha_vigencia": "2026-12-07T23:59:00-06:00",
+      "fuente": "Milenio Leon",
+      "id": "ALERTA_003",
+      "prioridad": "alta",
+      "titulo": "Detienen a asaltante con casi 700 mil pesos tras persecucion en Leon; lo ubico el C4",
+      "ubicacion": "Blvd. Paseo de los Insurgentes y Blvd. Manuel Lopez Sanabria",
+      "url": "https://www.milenio.com/comunidad/leon-detienen-a-asaltante-con-700-mil-pesos-tras-persecucion"
     },
     {
       "categoria": "clima",
-      "descripcion": "Este sabado 5 de diciembre Leon amanecio despejado y se espera un dia mayormente soleado, con maxima de 25 grados y minima de 7 grados durante la noche, sin probabilidad de lluvia. No hay alertas meteorologicas vigentes para la ciudad. La calidad del aire es moderada, con indice AQI de 77 y PM2.5 como contaminante principal. Se recomienda abrigarse por la manana y la noche por el descenso termico y protegerse del sol al mediodia, cuando el indice UV llegara a niveles altos. El viento soplara del suroeste con rafagas de hasta 34 kilometros por hora durante la tarde.",
+      "descripcion": "Este lunes 7 de diciembre Leon amanecio despejado y se espera un dia mayormente soleado, con maxima de 25 grados y minima de 7 grados durante la noche, sin probabilidad de lluvia. No hay alertas meteorologicas vigentes para la ciudad. La calidad del aire es moderada, con indice AQI de 66 y PM2.5 como contaminante principal. Se recomienda abrigarse por la manana y la noche por el descenso termico y protegerse del sol al mediodia, cuando el indice UV llegara a niveles altos. El viento soplara del sureste con rafagas de hasta 33 kilometros por hora durante la tarde.",
       "emoji": "☀️",
-      "fecha_publicacion": "2026-12-05T09:00:00-06:00",
-      "fecha_vigencia": "2026-12-05T23:59:00-06:00",
+      "fecha_publicacion": "2026-12-07T09:00:00-06:00",
+      "fecha_vigencia": "2026-12-07T23:59:00-06:00",
       "fuente": "weather.com",
-      "id": "ALERTA_006",
+      "id": "ALERTA_004",
       "prioridad": "baja",
-      "titulo": "Sabado soleado en Leon con maxima de 25 grados, minima de 7 y calidad del aire moderada",
+      "titulo": "Lunes soleado en Leon con maxima de 25 grados, minima de 7 y calidad del aire moderada",
       "ubicacion": "Leon, Guanajuato",
       "url": "https://weather.com/mx/gto/city/leon/hourbyhour"
     }
@@ -122,6 +96,6 @@
       "nombre": "Precaucion"
     }
   },
-  "total_alertas": 6,
-  "ultima_actualizacion": "2026-12-05T10:00:00-06:00"
+  "total_alertas": 4,
+  "ultima_actualizacion": "2026-12-07T10:00:00-06:00"
 }
