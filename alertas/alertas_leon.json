@@ -2,53 +2,92 @@
   "alertas": [
     {
       "categoria": "trafico",
-      "descripcion": "La modernizacion del bulevar Adolfo Lopez Mateos en Leon abre un nuevo frente de trabajo a partir de este lunes 7 de diciembre, en el tramo entre la avenida Los Carcamos y el bulevar Morelos, para acelerar la renovacion de la infraestructura hidraulica. Mas de 80 trabajadores participan en las obras, que se suman a las intervenciones ya en curso en otros puntos del bulevar, como el tramo de Camino a la Presa hacia el bulevar Juan Alonso de Torres. Durante las intervenciones permanecera disponible un carril para el transito vehicular y se garantizara el acceso peatonal a viviendas, negocios y comercios de la zona. El Gobierno Municipal estima que los tramos actualmente intervenidos queden habilitados a la circulacion en aproximadamente cuatro meses. Se recomienda anticipar los traslados y usar vias alternas como Torres Landa, La Luz, Bocanegra, Vicente Valtierra, Timoteo Lozano y Delta.",
+      "descripcion": "La manana de este martes 8 de diciembre se registro un choque multiple en la carretera Silao-Leon, a la altura del Aeropuerto Internacional del Bajio, con al menos cuatro vehiculos involucrados y un hombre con lesiones de consideracion. Segun los primeros reportes, una unidad de carga presuntamente sufrio un desperfecto, perdio el control y quedo atravesada en diagonal sobre el carril de alta velocidad, bloqueando el paso; los conductores que intentaron esquivarla terminaron impactandose entre si. Los cuerpos de emergencia acudieron al lugar y la circulacion rumbo a Leon se vio afectada en ese tramo. Se recomienda extremar precauciones y considerar vias alternas como el Eje Metropolitano.",
       "emoji": "🚗",
-      "fecha_publicacion": "2026-12-06T17:01:00-06:00",
-      "fecha_vigencia": "2027-04-07T23:59:00-06:00",
-      "fuente": "NotiBajio / Gobierno Municipal de Leon",
+      "fecha_publicacion": "2026-12-08T08:22:00-06:00",
+      "fecha_vigencia": "2026-12-08T23:59:00-06:00",
+      "fuente": "Cuentame Leon",
       "id": "ALERTA_001",
-      "prioridad": "media",
-      "titulo": "Nuevo frente de obras en Blvd. Lopez Mateos desde hoy 7 de diciembre, entre Los Carcamos y Morelos",
-      "ubicacion": "Blvd. Adolfo Lopez Mateos entre avenida Los Carcamos y bulevar Morelos",
-      "url": "https://notibajio.mx/amplian-obras-del-bulevar-lopez-mateos-en-leon-habra-nuevos-cierres-desde-el-7-de-diciembre/"
-    },
-    {
-      "categoria": "eventos",
-      "descripcion": "Los preparativos para la Feria Estatal de Leon 2027 modificaran la movilidad en la zona de Explora durante diciembre. El Parque Urbano recibira visitantes por ultimo dia el domingo 13 de diciembre y permanecera cerrado a partir del lunes 14 de diciembre para los trabajos de montaje y logistica. Ademas, a partir del lunes 21 de diciembre se cerraran a la circulacion el bulevar Vasco de Quiroga, a la altura de la calle Olimpo, y el Paseo de los Ninos, desde el bulevar Vasco de Quiroga hasta el Arco de Explora, antes de llegar al bulevar Francisco Villa. Ambas vialidades recuperaran su circulacion habitual el 15 de febrero de 2027, y el Parque Urbano reabrira el 2 de marzo de 2027. La Feria Estatal de Leon 2027 se realizara del 8 de enero al 4 de febrero de 2027. Se recomienda tomar precauciones y planear rutas alternas en la zona del recinto ferial.",
-      "emoji": "🎉",
-      "fecha_publicacion": "2026-12-06T12:00:00-06:00",
-      "fecha_vigencia": "2027-02-15T23:59:00-06:00",
-      "fuente": "Periodico Correo",
-      "id": "ALERTA_002",
-      "prioridad": "media",
-      "titulo": "Cierres viales por preparativos de la Feria Estatal de Leon 2027: Parque Urbano y dos vialidades de Explora",
-      "ubicacion": "Blvd. Vasco de Quiroga y Paseo de los Ninos, zona de Explora; Parque Urbano",
-      "url": "https://periodicocorreo.com.mx/leon/2026/dec/06/advierten-cierres-en-leon-por-preparativos-de-la-feria-estatal-2027-que-calles-se-cerraran-173267.html"
+      "prioridad": "alta",
+      "titulo": "Choque multiple en la carretera Silao-Leon deja un lesionado y bloquea el carril de alta cerca del Aeropuerto",
+      "ubicacion": "Carretera Silao-Leon, a la altura del Aeropuerto Internacional del Bajio, sentido a Leon",
+      "url": "https://cuentameleon.com/seguridad/choque-multiple-en-la-carretera-silao-leon-deja-un-hombre-lesionado-al-menos-cuatro-vehiculos-involucrados/"
     },
     {
       "categoria": "seguridad",
-      "descripcion": "Un hombre identificado como Jose Manuel 'N' fue detenido por elementos de la Policia Municipal de Leon luego de presuntamente despojar a punta de pistola de una suma cercana a los 700 mil pesos en efectivo a un ciudadano que acababa de realizar un retiro en una sucursal bancaria. Los hechos ocurrieron alrededor del mediodia del viernes 4 de diciembre sobre el bulevar Paseo de los Insurgentes: el presunto agresor intercepto al cuentahabiente, lo amago con un arma de fuego y huyo a bordo de una motocicleta. Operadores del C4 lo ubicaron mediante el sistema de videovigilancia urbana y la persecucion concluyo sobre el bulevar Manuel Lopez Sanabria, donde el sospechoso cayo de la motocicleta y fue asegurado. Le encontraron los fajos de billetes, un revolver abastecido con un cartucho util y tres casquillos percutidos, ademas de la motocicleta. El detenido, el dinero, el arma y el vehiculo quedaron a disposicion de la Fiscalia General del Estado de Guanajuato.",
+      "descripcion": "La manana de este martes 8 de diciembre se registro un ataque armado en la colonia Las Mandarinas, en Leon, que dejo una persona sin vida y otra gravemente lesionada. Los hechos ocurrieron sobre la calle Cacahuate, en su cruce con el bulevar Miguel de Cervantes Saavedra, a la altura de unas escaleras que conectan con la calle Aguacate, cuando dos hombres fueron atacados a balazos mientras bajaban las escaleras. Elementos de seguridad acordonaron la zona para preservar la escena y facilitar las labores de investigacion. Se recomienda evitar el area mientras continuan las diligencias.",
       "emoji": "🚨",
-      "fecha_publicacion": "2026-12-06T16:32:00-06:00",
-      "fecha_vigencia": "2026-12-07T23:59:00-06:00",
+      "fecha_publicacion": "2026-12-08T08:09:00-06:00",
+      "fecha_vigencia": "2026-12-08T23:59:00-06:00",
       "fuente": "Milenio Leon",
+      "id": "ALERTA_002",
+      "prioridad": "alta",
+      "titulo": "Ataque armado en la colonia Las Mandarinas deja un muerto y un herido grave",
+      "ubicacion": "Calle Cacahuate y bulevar Miguel de Cervantes Saavedra, colonia Las Mandarinas",
+      "url": "https://www.milenio.com/policia/leon-ataque-armado-en-las-mandarinas-deja-muerto-y-herido"
+    },
+    {
+      "categoria": "trafico",
+      "descripcion": "La manana de este lunes 7 de diciembre, minutos antes de las 7:00 horas, un automovil Mazda gris con cuatro ocupantes salio del camino y termino volcado entre la maleza sobre la carretera Leon-Lagos de Moreno, a la altura del establecimiento Carnitas El Alteno, en direccion a Lagos de Moreno. Una persona perdio la vida en el lugar y tres mas resultaron lesionadas y fueron trasladadas al Hospital General Regional. Elementos de Proteccion Civil, Bomberos y paramedicos del SAMU atendieron la emergencia, y personal del Instituto Jalisciense de Ciencias Forenses realizo las diligencias. De manera preliminar se senala el posible exceso de velocidad como causa del percance.",
+      "emoji": "🚗",
+      "fecha_publicacion": "2026-12-07T07:00:00-06:00",
+      "fecha_vigencia": "2026-12-08T23:59:00-06:00",
+      "fuente": "Periodico AM",
       "id": "ALERTA_003",
       "prioridad": "alta",
-      "titulo": "Detienen a asaltante con casi 700 mil pesos tras persecucion en Leon; lo ubico el C4",
-      "ubicacion": "Blvd. Paseo de los Insurgentes y Blvd. Manuel Lopez Sanabria",
-      "url": "https://www.milenio.com/comunidad/leon-detienen-a-asaltante-con-700-mil-pesos-tras-persecucion"
+      "titulo": "Volcadura mortal en la carretera Leon-Lagos de Moreno deja un muerto y tres heridos",
+      "ubicacion": "Carretera Leon-Lagos de Moreno, a la altura de Carnitas El Alteno, direccion a Lagos de Moreno",
+      "url": "https://www.am.com.mx/leon/2026/12/07/volcadura-de-auto-en-carretera-leon-lagos-de-moreno-deja-un-muerto-y-tres-heridos-1875136.html"
+    },
+    {
+      "categoria": "seguridad",
+      "descripcion": "La tarde del lunes 7 de diciembre, alrededor de las 14:00 horas, una mujer resulto lesionada al caer de un puente peatonal sobre el bulevar Adolfo Lopez Mateos, a la altura del Parque Hidalgo, cerca del cruce con la avenida Chapultepec. Tras el reporte al 911, paramedicos y elementos de la Policia Municipal y la Policia Vial acudieron al lugar para auxiliarla y resguardar la zona. La circulacion registro afectaciones mientras los agentes abanderaban el area durante la atencion de la emergencia. Hasta el cierre de la informacion no se habian dado a conocer su identidad, la gravedad de las lesiones ni un posible traslado hospitalario.",
+      "emoji": "🚨",
+      "fecha_publicacion": "2026-12-07T14:00:00-06:00",
+      "fecha_vigencia": "2026-12-08T23:59:00-06:00",
+      "fuente": "Heraldo Leon",
+      "id": "ALERTA_004",
+      "prioridad": "media",
+      "titulo": "Mujer resulta lesionada al caer de un puente peatonal en Blvd. Lopez Mateos, a la altura del Parque Hidalgo",
+      "ubicacion": "Blvd. Adolfo Lopez Mateos, a la altura del Parque Hidalgo, cruce con avenida Chapultepec",
+      "url": "https://www.heraldoleon.mx/resulta-herida-al-caer-de-puente/"
+    },
+    {
+      "categoria": "trafico",
+      "descripcion": "Desde este lunes 7 de diciembre quedo prohibida la vuelta en el cruce del bulevar Timoteo Lozano con el bulevar Hermanos Aldama, en Leon. La medida busca ordenar la circulacion en ese cruce y quienes se dirigen hacia el Centro deberan seguir la ruta alterna senalada por las autoridades de transito. Se recomienda a los automovilistas que circulan por la zona anticipar su recorrido y atender la senaletica y las indicaciones de la Policia Vial para evitar contratiempos.",
+      "emoji": "🚗",
+      "fecha_publicacion": "2026-12-07T15:51:00-06:00",
+      "fecha_vigencia": "2026-12-08T23:59:00-06:00",
+      "fuente": "Azteca Bajio",
+      "id": "ALERTA_005",
+      "prioridad": "media",
+      "titulo": "Prohiben la vuelta en el cruce de Timoteo Lozano y Hermanos Aldama; dan ruta alterna hacia el Centro",
+      "ubicacion": "Cruce de Blvd. Timoteo Lozano y Blvd. Hermanos Aldama",
+      "url": "https://www.aztecabajio.com/noticias/atentos-prohiben-la-vuelta-en-el-cruce-de-timoteo-lozano-y-hermanos-aldama-en-leon-sigue-esta-ruta-si-vas-al-centro/"
+    },
+    {
+      "categoria": "trafico",
+      "descripcion": "La manana de este martes 8 de diciembre se registro un choque entre dos vehiculos en el cruce de Camino Alfaro y el bulevar Vicente Valtierra, en Leon. El percance genero trafico intenso en direccion al bulevar Vicente Valtierra. Se recomienda a los automovilistas circular con precaucion por la zona y considerar vias alternas mientras se realizan las labores de atencion y retiro de las unidades.",
+      "emoji": "🚗",
+      "fecha_publicacion": "2026-12-08T09:00:00-06:00",
+      "fecha_vigencia": "2026-12-08T23:59:00-06:00",
+      "fuente": "Azteca Bajio",
+      "id": "ALERTA_006",
+      "prioridad": "media",
+      "titulo": "Choque en Camino Alfaro y Vicente Valtierra genera trafico intenso este martes",
+      "ubicacion": "Camino Alfaro y Blvd. Vicente Valtierra",
+      "url": "https://www.aztecabajio.com/noticias/"
     },
     {
       "categoria": "clima",
-      "descripcion": "Este lunes 7 de diciembre Leon amanecio despejado y se espera un dia mayormente soleado, con maxima de 25 grados y minima de 7 grados durante la noche, sin probabilidad de lluvia. No hay alertas meteorologicas vigentes para la ciudad. La calidad del aire es moderada, con indice AQI de 66 y PM2.5 como contaminante principal. Se recomienda abrigarse por la manana y la noche por el descenso termico y protegerse del sol al mediodia, cuando el indice UV llegara a niveles altos. El viento soplara del sureste con rafagas de hasta 33 kilometros por hora durante la tarde.",
+      "descripcion": "Este martes 8 de diciembre Leon amanecio despejado y se espera un dia mayormente soleado, con maxima de 26 grados y minima de 8 grados durante la noche, sin probabilidad de lluvia. No hay alertas meteorologicas vigentes para la ciudad. La calidad del aire es moderada, con indice AQI de 76 y PM2.5 como contaminante principal. Se recomienda abrigarse por la manana y la noche por el descenso termico y protegerse del sol al mediodia, cuando el indice UV llegara a niveles altos. El viento soplara del suroeste con rafagas de hasta 10 kilometros por hora durante la tarde.",
       "emoji": "☀️",
-      "fecha_publicacion": "2026-12-07T09:00:00-06:00",
-      "fecha_vigencia": "2026-12-07T23:59:00-06:00",
+      "fecha_publicacion": "2026-12-08T09:00:00-06:00",
+      "fecha_vigencia": "2026-12-08T23:59:00-06:00",
       "fuente": "weather.com",
-      "id": "ALERTA_004",
+      "id": "ALERTA_007",
       "prioridad": "baja",
-      "titulo": "Lunes soleado en Leon con maxima de 25 grados, minima de 7 y calidad del aire moderada",
+      "titulo": "Martes soleado en Leon con maxima de 26 grados, minima de 8 y calidad del aire moderada",
       "ubicacion": "Leon, Guanajuato",
       "url": "https://weather.com/mx/gto/city/leon/hourbyhour"
     }
@@ -96,6 +135,6 @@
       "nombre": "Precaucion"
     }
   },
-  "total_alertas": 4,
-  "ultima_actualizacion": "2026-12-07T10:00:00-06:00"
+  "total_alertas": 7,
+  "ultima_actualizacion": "2026-12-08T10:00:00-06:00"
 }
